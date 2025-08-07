@@ -1,0 +1,60 @@
+.sidebar {
+  min-width: 300px;
+  background: #FFFFFF;
+  padding: 20px; 
+  border-right: 1px solid #010203;
+  min-height: 100vh;
+  box-sizing: border-box; 
+  
+}
+
+.nav-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-item {
+  margin-bottom: 10px; 
+}
+
+.nav-link {
+  display: block; 
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600; 
+  color: Black; 
+  background: #F2F2F2;
+  border-radius: 8px; 
+  transition: all 0.3s ease;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px; /* Padding for the inner content */
+}
+
+.nav-link:hover {
+  background: #252b3d; /* Hover color */
+}
+
+/* Active State */
+.nav-link.active {
+  background: #ffaa00; /* Yellow background for the active item */
+  color: #000; /* Black text color for the active item */
+}
+
+.nav-link.active .nav-icon {
+  color: #000; /* Also make the icon black */
+}
+
+.nav-icon {
+  margin-right: 12px;
+  font-size: 16px;
+  color: #a0a6b8; /* Default icon color */
+}
+
+.nav-link:hover .nav-icon {
+  color: #fff; /* Icon color on hover */
+}

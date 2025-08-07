@@ -1,0 +1,134 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px; /* Reduced padding to make the header less tall */
+  background-color: #010203;
+  color: #fff;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; /* Applied font to the entire header */
+}
+
+/* Left Section */
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Added a gap between the logo and other potential items */
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon-box {
+  background-color: #ffaa00;
+  padding: 8px; /* Increased padding for a larger yellow box */
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px; /* Set a fixed height */
+  width: 32px; /* Set a fixed width to make it a perfect square */
+}
+
+.logo-image {
+  width: 18px; /* Adjusted image size to be a bit smaller inside the box */
+  height: 18px;
+}
+
+.logo-text {
+  font-weight: 900;
+  font-size: 18px;
+  font-family: 'Inter', sans-serif;
+  white-space: nowrap; /* Prevents the text from wrapping */
+}
+
+/* Center Section (Search Bar) */
+.header__center {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 40px; /* Added horizontal margin to separate it from the side sections */
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 18px 25px 18px 25px;
+  width: 100%; 
+  max-width: 500px; 
+}
+
+.search-icon {
+  color: #7a7a7a;
+  margin-right: 10px;
+}
+
+.search-input {
+  background: none;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.search-input::placeholder {
+  color: #7a7a7a;
+}
+
+/* Right Section */
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Reduced gap to be closer to the design */
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #D90000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px; 
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  height: 36px; /* Set a fixed height to match the overall header elements */
+}
+
+.logout-button:hover {
+  background-color: #e60000;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-weight: 900; /* Adjusted font weight to be bolder */
+  font-size: 14px; /* Reduced font size to match the design */
+}
+
+.user-status {
+  font-size: 12px;
+  color: #7a7a7a;
+  white-space: nowrap; /* Prevents the text from wrapping */
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #7a7a7a;
+  border-radius: 50%;
+  border: 2px solid #fff; /* Added a white border for the avatar */
+}

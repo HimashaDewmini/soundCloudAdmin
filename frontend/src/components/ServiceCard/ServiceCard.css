@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  color: #fff; /* Set a default text color for all elements */
+}
+
+.service-card {
+  background: #151b2e; /* Slightly darker background color */
+  border: 1px solid #2a2f3e;
+  border-radius: 12px;
+  padding: 25px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden; /* Hide the popular badge's overflow */
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #ffaa00; /* Yellow background */
+  color: #000;
+  padding: 8px 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border-bottom-left-radius: 8px; /* Rounded bottom-left corner */
+}
+
+.popular-badge > svg {
+  color: #000;
+  font-size: 12px;
+}
+
+.popular-badge > span {
+  color: #000;
+}
+
+.service-header {
+  margin-bottom: 20px;
+}
+
+.service-title {
+  font-size: 20px; /* Slightly larger title */
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.service-subtitle {
+  font-size: 14px;
+  color: #a0a6b8;
+  line-height: 1.4;
+}
+
+.service-price {
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.current-price {
+  font-size: 30px; /* Larger current price */
+  font-weight: 700;
+  color: #fff; /* White color for the main price */
+}
+
+.original-price {
+  font-size: 16px;
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.delivery-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #a0a6b8;
+  margin-bottom: 20px;
+}
+
+.delivery-icon {
+  color: #a0a6b8; /* Icon color */
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Spacing between feature items */
+  margin: 20px 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #a0a6b8;
+}
+
+.feature-icon {
+  color: #a0a6b8; /* Shield icon color */
+  margin-right: 15px;
+  font-size: 16px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px; /* More space above the buttons */
+}
+
+.edit-btn, .delete-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #000; /* Text color for buttons */
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background: #ffaa00; /* Yellow background */
+}
+
+.edit-btn:hover {
+  background: #e69500;
+}
+
+.delete-btn {
+  background: #ff3333; /* Red background */
+  color: #fff; /* White text for the delete button */
+}
+
+.delete-btn:hover {
+  background: #cc2a2a;
+}
+
+.edit-btn > svg, .delete-btn > svg {
+  font-size: 14px;
+}
+
+.delete-btn > svg {
+  color: #fff; /* White icon for the delete button */
+}
